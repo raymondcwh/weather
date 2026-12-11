@@ -1,0 +1,23 @@
+hko_open_data:
+  api_url: https://data.weather.gov.hk/weatherAPI/opendata/opendata.php
+  data_requests:
+    - data_type: CLMMAXT
+      data_format: csv
+      station: HKO
+    - data_type: CLMMINT
+      data_format: csv
+      station: HKO
+
+hko_open_data_rainfall:
+  api_url: https://data.weather.gov.hk/weatherAPI/opendata/hourlyRainfall.php
+
+hko_daily_max_min_by_10min:
+  api_url: https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_since_midnight_maxmin_csdi_4.csv
+
+hko_historical:
+  api_url: https://app.data.gov.hk/v1/historical-archive
+  actions:
+    - list-files
+    - get-file
+
+  
